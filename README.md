@@ -81,14 +81,15 @@ Enable chroma and brightness calculations with blocksize 32 write to vca.csv
 If you use this project in your research, please cite:
 
 ```bibtex
-@inproceedings{vca-ffmpeg,
-  title={VCA-FFMPEG: A FFmpeg Filter for Video Complexity Analysis},
-  author={Amirpour, Hadi and Skipenko, Mykyta and Timmerer, Christian},
-  booktitle = {Proceedings of the 34rd ACM International Conference on Multimedia},
-  year={2026},
-  publisher = {Association for Computing Machinery},
-  doi={10.1145/3767308.3834752},
-  location = {Rio de Janeiro, Brazil},
-  series = {MM '26}
+@inproceedings{VCA-FFMPEG,
+author = {Amirpour, Hadi and Skipenko, Mykyta and Timmerer, Christian},
+title = {VCA-FFMPEG: A FFmpeg Filter for Video Complexity Analysis},
+year = {2026},
+url = {https://doi.org/10.1145/3767308.3834752},
+doi = {10.1145/3767308.3834752},
+booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+pages = {17100–17104},
+location = {Rio de Janeiro, Brazil},
+series = {MM '26}
 }
 ```
