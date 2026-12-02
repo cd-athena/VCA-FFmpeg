@@ -245,7 +245,7 @@ static void perform_vca(AVFilterContext *ctx, AVFilterLink *inlink, AVFrame *in,
     VCAContext *v, int plane_i, double* h, uint32_t* E, uint32_t* L){
     VCAPlaneInfo* plane = v->plane[plane_i];
 
-    int stride = in->linesize[plane_i] / plane->pxl_depth;
+    int stride = in->linesize[plane_i];
     int nb_threads = ff_filter_get_nb_threads(ctx);
     void* calc_vca_slice;
 

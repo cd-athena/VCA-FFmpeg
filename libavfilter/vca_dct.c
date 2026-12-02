@@ -556,7 +556,7 @@ static void copy_vals_w_padding(unsigned pxl_depth, unsigned blocksize, uint8_t 
             buffer_last_line = buffer;
             for (; x < blocksize - padding_r; x++)
                 *(buffer++) = (int16_t)(src[x]);
-            const int16_t last = (int16_t)(src[x]);
+            const int16_t last = (int16_t)(src[x - 1]);
             for (; x < blocksize; x++)
                 *(buffer++) = last;
         }
